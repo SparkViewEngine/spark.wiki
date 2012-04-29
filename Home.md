@@ -1,1 +1,1 @@
-Welcome to the spark wiki!
+[Jade support add for Spark](https://github.com/SparkViewEngine/spark/wiki/Jade-Support)
