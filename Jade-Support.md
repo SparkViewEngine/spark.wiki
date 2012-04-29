@@ -1,4 +1,4 @@
-#Jade Support from Spark v1.7.0.0
+#Jade Syntax Support from Spark v1.7.0.0
 
 Spark has begun to support a different kind of syntax called Jade. You can read up more about Jade at http://jade-lang.com/
 
