@@ -1,1 +1,1 @@
-[Jade support added for Spark](https://github.com/SparkViewEngine/spark/wiki/Jade-Support)
+[Jade/Haml like syntax support added for Spark](https://github.com/SparkViewEngine/spark/wiki/Jade-Support)
