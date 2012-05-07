@@ -9,6 +9,6 @@ It should be noted that this is only the provisional support and point releases 
 This feature is very new, but for now you can see an example of Jade syntax usage in these places:
 
 * [Some Razor views compared with Jade views](https://gist.github.com/2371061)
-* [Used on the OWIN/Gate project with Sake for builds](https://github.com/loudej/gate/tree/makefiles/src/build)
+* [Used on the OWIN/Gate project with Sake for builds](https://github.com/loudej/gate/tree/master/src/build)
 * [The new Sake library (think make for C#) itself based upon the Spark View Engine](https://github.com/loudej/sake/tree/master/src/Sake.Library/Shared)
-* [The make file on the OWIN/gate project](https://github.com/loudej/gate/blob/makefiles/makefile.shade)
+* [The make file on the OWIN/gate project](https://github.com/loudej/gate/blob/master/makefile.shade)
