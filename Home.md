@@ -1,3 +1,5 @@
+Welcome to the Spark View Engine Wiki - please let us know if you don't find what you're looking for so we can make sure it is sorted out. Or raise an [issue](https://github.com/SparkViewEngine/spark/issues/new) if you're feeling up to it! :)
+
 # Where can I get help?
  * Firstly, [StackOverflow](http://stackoverflow.com/search?q=spark-view-engine) is the best place to get your questions answered as there is much more visibility
  * Secondly, you could try the [Spark Dev Google Group](https://groups.google.com/forum/?fromgroups=#!forum/spark-dev) instead
