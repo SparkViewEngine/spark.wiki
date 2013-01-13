@@ -11,5 +11,6 @@ Welcome to the Spark View Engine Wiki - please let us know if you don't find wha
 
 # Documentation
 [Elements Reference](https://github.com/SparkViewEngine/spark/wiki/Elements-Reference)
+[Spark Bindings](https://github.com/SparkViewEngine/spark/wiki/Spark-Bindings)
 
 [Jade/Haml like syntax support added for Spark](https://github.com/SparkViewEngine/spark/wiki/Jade-Haml-like-syntax-support)
