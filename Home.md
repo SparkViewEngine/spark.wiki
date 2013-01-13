@@ -10,6 +10,7 @@ Welcome to the Spark View Engine Wiki - please let us know if you don't find wha
  * Also check out these [community resources](https://github.com/SparkViewEngine/spark/wiki/Community-Resources) gathered over time
 
 # Documentation
+ * [Configuration](https://github.com/SparkViewEngine/spark/wiki/Configuration)
  * [Elements Reference](https://github.com/SparkViewEngine/spark/wiki/Elements-Reference)
  * [Spark Bindings](https://github.com/SparkViewEngine/spark/wiki/Spark-Bindings)
 
