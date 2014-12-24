@@ -11,6 +11,7 @@ Welcome to the Spark View Engine Wiki - please let us know if you don't find wha
 
 # Documentation
  * [Configuration](https://github.com/SparkViewEngine/spark/wiki/Configuration)
+ * [Master Layouts](https://github.com/SparkViewEngine/spark/wiki/Master-Layouts)
  * [Elements Reference](https://github.com/SparkViewEngine/spark/wiki/Elements-Reference)
  * [Spark Bindings](https://github.com/SparkViewEngine/spark/wiki/Spark-Bindings)
 
