@@ -12,7 +12,7 @@ In the `<monorail>` section configure the spark view engine.
 That's about it really.
 
 ## Adding to Asp.Net MVC
-View engines are no managed by the controller.
+View engines are not managed by the controller.
 
 The simplest way to use Spark from an Asp.Net MVC web application is to register an instance of the `SparkViewFactory` inn your `Global Application_Start` function at the same point you would be registering routes and such.
 ```csharp
